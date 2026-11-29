@@ -140,9 +140,10 @@ Progress so far:
 | Relay attribution badge on messages | Done |
 | In-app nRF52 firmware updates over Bluetooth (Nordic DFU) | Done, needs a radio test |
 | Deep-link sharing (open a contact or position from a link or QR code) | Done |
+| Opt-in network stats sharing for the live numbers on meshmayhem.org (off by default) | Done, needs a radio test |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 53](../../releases/tag/v0.1.0-test.53)** (28 November 2026). Tests 52 and 53 added sorting chats by most-recent message, scrolling to oldest unread, a CLI firmware guard and confirmation for destructive commands, a **reachability label** for contacts, telemetry subscribe on connect (firmware v1.18+), **in-app nRF52 firmware updates** over Bluetooth (Nordic DFU), a **Who Relays Me** screen, a **relay attribution badge** on messages, **deep-link sharing** so you can open a contact or a position from a link or QR code, and **path trace on the map** so you can tap a node and see the route its messages took.
+The latest test build is **[0.1.0 test 54](../../releases/tag/v0.1.0-test.54)** (28 November 2026). Test 54 added opt-in **network stats sharing** (Radio settings → Share network stats, off by default) for the live network numbers on meshmayhem.org. Tests 52 and 53 added sorting chats by most-recent message, scrolling to oldest unread, a CLI firmware guard and confirmation for destructive commands, a **reachability label** for contacts, telemetry subscribe on connect (firmware v1.18+), **in-app nRF52 firmware updates** over Bluetooth (Nordic DFU), a **Who Relays Me** screen, a **relay attribution badge** on messages, **deep-link sharing** so you can open a contact or a position from a link or QR code, and **path trace on the map** so you can tap a node and see the route its messages took.
 
 Since test 37:
 
@@ -151,6 +152,7 @@ Since test 37:
 - **Test 41:** settings kept on the phone open without a radio, a plain message when another app holds the radio, MeshCore protocol fixes, "Last hop" on the Traffic map, report status for community moderation, and accessibility fixes.
 - **Tests 42 and 43:** copied SARNEG text is cleared by Android itself, so it still happens if the app has been closed. If you allow exact alarms for the app in SARNEG → Options, it clears on the minute.
 - **Tests 52 and 53:** sort chats by most recent, scroll to oldest unread, CLI firmware guard and destructive-command confirmation, reachability label, telemetry subscribe on connect, in-app nRF52 OTA via Nordic DFU, Who Relays Me screen, relay attribution badge, deep-link sharing, path trace on the map.
+- **Test 54:** opt-in network stats sharing, off by default. While it is on, the app sends meshmayhem.org a small summary of what your radio hears (packet count, best signal, most hops, scrambled node IDs). Never messages, names or locations.
 
 Some keyboards, including Samsung's, keep their own clipboard history and ignore the request not to. No app can clear another app's history, so clear it in the keyboard if you need to.
 
