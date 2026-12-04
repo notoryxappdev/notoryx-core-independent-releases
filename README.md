@@ -27,13 +27,13 @@ This repository hosts builds of NOTORYX Independent, the new from-scratch editio
   <tr>
     <td><img src="screenshots/appearance.png" width="200" alt="Appearance with the five themes, BLACKOUT selected"></td>
     <td><img src="screenshots/background.png" width="200" alt="Chats on frosted glass cards over a mesh gradient background"></td>
-    <td><sub>Screens in the default BLACKOUT theme, with a test radio and made-up names and places. The BLACKOUT icon and theme arrive in the build after test 37.</sub></td>
+    <td><sub>Screens in the default BLACKOUT theme, with a test radio and made-up names and places.</sub></td>
   </tr>
 </table>
 
 ## Status: in development, test builds out
 
-This edition of NOTORYX Core is being written from scratch (MIT licensed). Until it matches the current app's features, the current NOTORYX Core keeps shipping from [notoryx-core-releases](https://github.com/TheLogsAreScreaming/notoryx-core-releases) and stays the one to use every day.
+This edition of NOTORYX Core is being written from scratch (MIT licensed). Until it matches the current app's features, the current NOTORYX Core keeps shipping from [notoryx-core-releases](https://gitlab.com/notoryx1/notoryx-core-releases) and stays the one to use every day.
 
 Progress so far:
 
@@ -130,16 +130,22 @@ Progress so far:
 | Live Traffic map (packets drawn hop by hop) | Done, checked with a real radio |
 | Stale-node badge and range rings | Done, checked on a phone with a radio |
 | SARNEG code words (auto-clear, Random word, well-known word warning) | Done, checked on a phone (auto-clear not yet) |
-| BLACKOUT icon and theme (default), five themes in all | Next build |
+| BLACKOUT icon and theme (default), five themes in all | Done |
+| Tools tab: every tool in six groups, with search | Done, needs a phone test |
+| Get started checklist on the Chats tab | Done, needs a phone test |
+| Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 37](../../releases/tag/v0.1.0-test.37)** (21 November 2026). It adds SARNEG code words: send grids, frequencies and times as letters from a code word your team agrees on, and tap a received `[SARNEG]` message to decode it. Copied text and decoded results clear after a minute, a Random word button picks a fresh word, and the app warns about well-known words. The same format and code-word QR code work in every NOTORYX app. It keeps numbers away from a casual listener; it isn't encryption. [What SARNEG is and why we added it](https://meshmayhem.org/notoryx/#sarneg).
+The latest test build is **[0.1.0 test 55](../../releases/tag/v0.1.0-test.55)** (4 December 2026). It adds:
 
-**Next build:** the new NOTORYX BLACKOUT icon, and the BLACKOUT theme (black and steel grey, with red and amber kept for warnings) as the default. Automatic, Trail, High contrast and Colour-blind safe stay; Light, Dark, Night and Lake are removed, and anyone who had one of those picked moves to BLACKOUT.
+- **Tools tab.** A fourth tab lists every tool in the app in six groups, with a search box. Tools that need a radio are greyed out until one is connected.
+- **Get started list.** A short checklist on the Chats tab that ticks off as you go: connect your radio, use your area's settings, set your name and position, find a channel, set up SOS and check-ins, and look through the tools. It folds to one line and can be hidden.
+- **Mesh health score.** One line on the Chats tab gives a score from 0 to 100 for how likely a message is to get through from where you are, with a tip. Tap it to see each part. It's worked out on your device; nothing is sent.
+- **Area settings from GitLab.** The live list of area settings now loads from this repository again.
 
 ## Which Android file?
 
-- `…-android-arm64.apk` (about 54 MB): almost every phone since 2017. Start here.
+- `…-android-arm64.apk` (about 58 MB): almost every phone since 2017. Start here.
 - `…-android.apk` (about 150 MB): older 32-bit phones, Chromebooks and emulators.
 
 Both have the same version and signature, so either updates the other in place.
@@ -149,22 +155,22 @@ Both have the same version and signature, so either updates the other in place.
 [Obtainium](https://github.com/ImranR98/Obtainium) can install new Android builds from here as they come out:
 
 1. In Obtainium, tap **Add App**.
-2. **App source URL:** `https://github.com/TheLogsAreScreaming/notoryx-core-independent-releases`
-3. Turn on **Include prereleases**. Every test build is a pre-release, so without this Obtainium finds nothing.
+2. **App source URL:** `https://gitlab.com/notoryx1/notoryx-core-independent-releases`
+3. If Obtainium shows **Include prereleases**, turn it on: every build here is a test build.
 4. **Filter APKs by regular expression:** `arm64` for most phones, or `android\.apk$` for the full build.
 5. Tap **Add**, then **Install**. A copy you installed by hand gets updated too, because the signing key is the same.
 
-This works from test 15 on. Earlier builds all reported version `0.1.0`, so Obtainium couldn't tell them apart.
+Builds on GitLab start at test 54. If you added the app in Obtainium with the old GitHub address, edit it and change the source URL to the one above.
 
 ## Installs alongside the current app
 
-The new app has its own app ID, so you can keep both installed. It shows up as **NOTORYX Independent**. Up to test 37 it has a silver NOTORYX icon; from the next build on it has the steel BLACKOUT eagle-N.
+The new app has its own app ID, so you can keep both installed. It shows up as **NOTORYX Independent**, with the steel BLACKOUT eagle-N icon.
 
 | | Current NOTORYX Core | NOTORYX Independent |
 |---|---|---|
 | Android app ID | `com.bastionmesh.bastion` | `com.bastionmesh.notoryx_core` |
 | Mac bundle ID | `com.bastionmesh.bastion` | `com.bastionmesh.notoryxCore` |
-| Downloads | [notoryx-core-releases](https://github.com/TheLogsAreScreaming/notoryx-core-releases) | here |
+| Downloads | [notoryx-core-releases](https://gitlab.com/notoryx1/notoryx-core-releases) | here |
 
 The two apps don't share data. Contacts and channels stored on your radio show up in both, because they live on the radio.
 
