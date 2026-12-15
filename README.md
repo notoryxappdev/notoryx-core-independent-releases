@@ -33,7 +33,7 @@ This repository hosts builds of NOTORYX Independent, the new from-scratch editio
 
 ## Status: in development, test builds out
 
-This edition of NOTORYX Core is being written from scratch (MIT licensed). Until it matches the current app's features, the current NOTORYX Core keeps shipping from [notoryx-core-releases](https://github.com/TheLogsAreScreaming/notoryx-core-releases) and stays the one to use every day.
+This edition of NOTORYX Core is being written from scratch (MIT licensed). Until it matches the current app's features, the current NOTORYX Core keeps shipping from [notoryx-core-releases](https://gitlab.com/notoryx1/notoryx-core-releases) and stays the one to use every day.
 
 Progress so far:
 
@@ -141,9 +141,16 @@ Progress so far:
 | In-app nRF52 firmware updates over Bluetooth (Nordic DFU) | Done, needs a radio test |
 | Deep-link sharing (open a contact or position from a link or QR code) | Done |
 | Opt-in network stats sharing for the live numbers on meshmayhem.org (off by default) | Done, needs a radio test |
+| Tools tab: every tool in six groups, with search | Done, needs a phone test |
+| Get started checklist on the Chats tab | Done, needs a phone test |
+| Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 54](../../releases/tag/v0.1.0-test.54)** (28 November 2026). Test 54 added opt-in **network stats sharing** (Radio settings → Share network stats, off by default) for the live network numbers on meshmayhem.org. Tests 52 and 53 added sorting chats by most-recent message, scrolling to oldest unread, a CLI firmware guard and confirmation for destructive commands, a **reachability label** for contacts, telemetry subscribe on connect (firmware v1.18+), **in-app nRF52 firmware updates** over Bluetooth (Nordic DFU), a **Who Relays Me** screen, a **relay attribution badge** on messages, **deep-link sharing** so you can open a contact or a position from a link or QR code, and **path trace on the map** so you can tap a node and see the route its messages took.
+The latest test build is **[0.1.0 test 55](../../releases/tag/v0.1.0-test.55)** (4 December 2026). It adds:
+
+- **Tools tab.** A fourth tab lists every tool in the app in six groups, with a search box. Tools that need a radio are greyed out until one is connected.
+- **Get started list.** A short checklist on the Chats tab that ticks off as you go. It folds to one line and can be hidden.
+- **Mesh health score.** One line on the Chats tab gives a score from 0 to 100 for how likely a message is to get through from where you are, with a tip. It's worked out on your device; nothing is sent.
 
 Since test 37:
 
@@ -158,7 +165,7 @@ Some keyboards, including Samsung's, keep their own clipboard history and ignore
 
 ## Which Android file?
 
-- `…-android-arm64.apk` (about 54 MB): almost every phone since 2017. Start here.
+- `…-android-arm64.apk` (about 58 MB): almost every phone since 2017. Start here.
 - `…-android.apk` (about 150 MB): older 32-bit phones, Chromebooks and emulators.
 
 Both have the same version and signature, so either updates the other in place.
@@ -168,12 +175,12 @@ Both have the same version and signature, so either updates the other in place.
 [Obtainium](https://github.com/ImranR98/Obtainium) can install new Android builds from here as they come out:
 
 1. In Obtainium, tap **Add App**.
-2. **App source URL:** `https://github.com/TheLogsAreScreaming/notoryx-core-independent-releases`
+2. **App source URL:** `https://github.com/notoryxappdev/notoryx-core-independent-releases`
 3. Turn on **Include prereleases**. Every test build is a pre-release, so without this Obtainium finds nothing.
 4. **Filter APKs by regular expression:** `arm64` for most phones, or `android\.apk$` for the full build.
 5. Tap **Add**, then **Install**. A copy you installed by hand gets updated too, because the signing key is the same.
 
-This works from test 15 on. Earlier builds all reported version `0.1.0`, so Obtainium couldn't tell them apart.
+This works from test 15 on. Earlier builds all reported version `0.1.0`, so Obtainium couldn't tell them apart. If you added the app with an older address (GitLab, or a different GitHub account), add it again with the one above and remove the old entry.
 
 ## Installs alongside the current app
 
@@ -183,7 +190,7 @@ The new app has its own app ID, so you can keep both installed. It shows up as *
 |---|---|---|
 | Android app ID | `com.bastionmesh.bastion` | `com.bastionmesh.notoryx_core` |
 | Mac bundle ID | `com.bastionmesh.bastion` | `com.bastionmesh.notoryxCore` |
-| Downloads | [notoryx-core-releases](https://github.com/TheLogsAreScreaming/notoryx-core-releases) | here |
+| Downloads | [notoryx-core-releases](https://gitlab.com/notoryx1/notoryx-core-releases) | here |
 
 The two apps don't share data. Contacts and channels stored on your radio show up in both, because they live on the radio.
 
