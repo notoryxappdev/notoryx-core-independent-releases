@@ -144,13 +144,14 @@ Progress so far:
 | Tools tab: every tool in six groups, with search | Done, needs a phone test |
 | Get started checklist on the Chats tab | Done, needs a phone test |
 | Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
+| Scan a QR code from a photo (Android and Mac) | Done, needs a phone test |
+| Path trace fallback (shows where a route stops) | Done, needs a radio test |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 55](../../releases/tag/v0.1.0-test.55)** (4 December 2026). It adds:
+The latest test build is **[0.1.0 test 56](../../releases/tag/v0.1.0-test.56)** (15 December 2026). It adds:
 
-- **Tools tab.** A fourth tab lists every tool in the app in six groups, with a search box. Tools that need a radio are greyed out until one is connected.
-- **Get started list.** A short checklist on the Chats tab that ticks off as you go. It folds to one line and can be hidden.
-- **Mesh health score.** One line on the Chats tab gives a score from 0 to 100 for how likely a message is to get through from where you are, with a tip. It's worked out on your device; nothing is sent.
+- **Scan a QR code from a photo** (Android and Mac), plus a flashlight button in the scanner.
+- **Path trace shows where a route stops.** If a trace doesn't come back, the app tries shorter and shorter routes until something answers, then shows how far it got.
 
 Since test 37:
 
@@ -160,6 +161,7 @@ Since test 37:
 - **Tests 42 and 43:** copied SARNEG text is cleared by Android itself, so it still happens if the app has been closed. If you allow exact alarms for the app in SARNEG → Options, it clears on the minute.
 - **Tests 52 and 53:** sort chats by most recent, scroll to oldest unread, CLI firmware guard and destructive-command confirmation, reachability label, telemetry subscribe on connect, in-app nRF52 OTA via Nordic DFU, Who Relays Me screen, relay attribution badge, deep-link sharing, path trace on the map.
 - **Test 54:** opt-in network stats sharing, off by default. While it is on, the app sends meshmayhem.org a small summary of what your radio hears (packet count, best signal, most hops, scrambled node IDs). Never messages, names or locations.
+- **Test 55:** the Tools tab with search, the Get started list on the Chats tab, and the mesh health score (0 to 100, worked out on your device).
 
 Some keyboards, including Samsung's, keep their own clipboard history and ignore the request not to. No app can clear another app's history, so clear it in the keyboard if you need to.
 
