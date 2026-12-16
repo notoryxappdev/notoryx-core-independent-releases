@@ -144,14 +144,14 @@ Progress so far:
 | Tools tab: every tool in six groups, with search | Done, needs a phone test |
 | Get started checklist on the Chats tab | Done, needs a phone test |
 | Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
-| Scan a QR code from a photo (Android and Mac) | Done, needs a phone test |
-| Path trace fallback (shows where a route stops) | Done, needs a radio test |
+| Scan a QR code from a photo (Android and Mac) | Done, checked on an Android phone |
+| Path trace fallback (shows where a route stops) | Done, checked with a real radio |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 56](../../releases/tag/v0.1.0-test.56)** (15 December 2026). It adds:
+The latest test build is **[0.1.0 test 57](../../releases/tag/v0.1.0-test.57)** (16 December 2026), for Android and Windows. **The Mac version isn't ready yet** and will be added to the same release; until then, Mac users can stay on [test 56](../../releases/tag/v0.1.0-test.56). Test 57 adds:
 
-- **Scan a QR code from a photo** (Android and Mac), plus a flashlight button in the scanner.
-- **Path trace shows where a route stops.** If a trace doesn't come back, the app tries shorter and shorter routes until something answers, then shows how far it got.
+- **Saved radios with the same name can be told apart.** "Open saved chats" now shows the start of each radio's key and the date it was last connected.
+- **A clearer QR scanner.** Its messages no longer sit behind Android's navigation buttons, and its instructions are translated into all 18 languages.
 
 Since test 37:
 
@@ -162,6 +162,7 @@ Since test 37:
 - **Tests 52 and 53:** sort chats by most recent, scroll to oldest unread, CLI firmware guard and destructive-command confirmation, reachability label, telemetry subscribe on connect, in-app nRF52 OTA via Nordic DFU, Who Relays Me screen, relay attribution badge, deep-link sharing, path trace on the map.
 - **Test 54:** opt-in network stats sharing, off by default. While it is on, the app sends meshmayhem.org a small summary of what your radio hears (packet count, best signal, most hops, scrambled node IDs). Never messages, names or locations.
 - **Test 55:** the Tools tab with search, the Get started list on the Chats tab, and the mesh health score (0 to 100, worked out on your device).
+- **Test 56:** scan a QR code from a photo (Android and Mac), a flashlight button in the scanner, and path trace shows where a route stops.
 
 Some keyboards, including Samsung's, keep their own clipboard history and ignore the request not to. No app can clear another app's history, so clear it in the keyboard if you need to.
 
