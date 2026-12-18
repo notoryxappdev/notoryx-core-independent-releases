@@ -148,7 +148,7 @@ Progress so far:
 | Path trace fallback (shows where a route stops) | Done, checked with a real radio |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 57](../../releases/tag/v0.1.0-test.57)** (16 December 2026), for Android and Windows. **The Mac version isn't ready yet** and will be added to the same release; until then, Mac users can stay on [test 56](../../releases/tag/v0.1.0-test.56). Test 57 adds:
+The latest test build is **[0.1.0 test 57](../../releases/tag/v0.1.0-test.57)** (16 December 2026), for Android, Mac and Windows (the Mac version was added on 18 December). It adds:
 
 - **Saved radios with the same name can be told apart.** "Open saved chats" now shows the start of each radio's key and the date it was last connected.
 - **A clearer QR scanner.** Its messages no longer sit behind Android's navigation buttons, and its instructions are translated into all 18 languages.
