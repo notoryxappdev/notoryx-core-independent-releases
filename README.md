@@ -144,14 +144,19 @@ Progress so far:
 | Tools tab: every tool in six groups, with search | Done, needs a phone test |
 | Get started checklist on the Chats tab | Done, needs a phone test |
 | Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
+| Everything listed for test 59 above | Done, needs phone and radio tests |
 | Scan a QR code from a photo (Android and Mac) | Done, checked on an Android phone |
 | Path trace fallback (shows where a route stops) | Done, checked with a real radio |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 57](../../releases/tag/v0.1.0-test.57)** (16 December 2026), for Android, Mac and Windows (the Mac version was added on 18 December). It adds:
+The latest test build is **[0.1.0 test 59](../../releases/tag/v0.1.0-test.59)**, for Android, Mac and Windows. It's the biggest update so far, and almost nothing new in it has been tried on a real radio yet. Don't rely on its SOS, check-ins or alarms for your safety. It adds:
 
-- **Saved radios with the same name can be told apart.** "Open saved chats" now shows the start of each radio's key and the date it was last connected.
-- **A clearer QR scanner.** Its messages no longer sit behind Android's navigation buttons, and its instructions are translated into all 18 languages.
+- **A new look** with a Home page, five tabs and more themes.
+- **Everyday chat and alerts:** bookmarks, chat groups, GIFs, colour photos, more emoji, a spam filter, and messages that wait until the radio is back.
+- **Safety, trips and teams:** SOS with progress, check-ins, trip plans, waypoints, checklists, an app lock, and emergency messages from other apps raise the alarm.
+- **Repeaters, map and coverage:** look after all your repeaters in one place, coverage recording, line of sight, trails and map areas to download.
+- **Several radios at once**, automation rules, MQTT with several servers, a setup guide, a demo radio and troubleshooting.
+- **New messages read aloud** and translated on your phone.
 
 Since test 37:
 
@@ -163,13 +168,15 @@ Since test 37:
 - **Test 54:** opt-in network stats sharing, off by default. While it is on, the app sends meshmayhem.org a small summary of what your radio hears (packet count, best signal, most hops, scrambled node IDs). Never messages, names or locations.
 - **Test 55:** the Tools tab with search, the Get started list on the Chats tab, and the mesh health score (0 to 100, worked out on your device).
 - **Test 56:** scan a QR code from a photo (Android and Mac), a flashlight button in the scanner, and path trace shows where a route stops.
+- **Test 57:** saved radios with the same name can be told apart, and a clearer QR scanner.
+- **Test 58:** frequency hopping settings for radios whose firmware supports it, and long chats open sooner.
 
 Some keyboards, including Samsung's, keep their own clipboard history and ignore the request not to. No app can clear another app's history, so clear it in the keyboard if you need to.
 
 ## Which Android file?
 
-- `…-android-arm64.apk` (about 58 MB): almost every phone since 2017. Start here.
-- `…-android.apk` (about 150 MB): older 32-bit phones, Chromebooks and emulators.
+- `…-android-arm64.apk` (about 72 MB): almost every phone since 2017. Start here.
+- `…-android.apk` (about 200 MB): older 32-bit phones, Chromebooks and emulators.
 
 Both have the same version and signature, so either updates the other in place.
 
