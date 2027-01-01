@@ -144,12 +144,23 @@ Progress so far:
 | Tools tab: every tool in six groups, with search | Done, needs a phone test |
 | Get started checklist on the Chats tab | Done, needs a phone test |
 | Mesh health score (0 to 100, worked out on your device) | Done, needs a radio test |
-| Everything listed for test 59 above | Done, needs phone and radio tests |
+| Everything listed for tests 59 and 61 below | Done, needs phone and radio tests |
 | Scan a QR code from a photo (Android and Mac) | Done, checked on an Android phone |
 | Path trace fallback (shows where a route stops) | Done, checked with a real radio |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 59](../../releases/tag/v0.1.0-test.59)**, for Android, Mac and Windows. It's the biggest update so far, and almost nothing new in it has been tried on a real radio yet. Don't rely on its SOS, check-ins or alarms for your safety. It adds:
+The latest test build is **[0.1.0 test 61](../../releases/tag/v0.1.0-test.61)**, for Android, Mac and Windows. Please update from test 59: this one fixes three older problems, and one of them could send an SOS after a quick tap. Almost nothing new has been tried on a real radio yet, so don't rely on its SOS, check-ins or alarms for your safety. There was no test 60.
+
+Test 61 adds:
+
+- **Chats:** swipe to reply, one plus button, and the chat list beside the open chat on wide screens.
+- **Contacts and repeaters:** a full page for each, when every node was last heard, and the repeater's own clock.
+- **Messages in order**, and Back keeps your radio connected.
+- **A second PIN that quietly calls for help**, off until you turn it on. It has a practice mode.
+- **Map:** filters, zoom buttons, a press and hold menu, and places people share in chats.
+- **Miles or kilometres**, sharing to other apps, messages in the car, kept routes, and US weather warnings if you turn them on.
+
+[Test 59](../../releases/tag/v0.1.0-test.59) was the biggest update so far. It added:
 
 - **A new look** with a Home page, five tabs and more themes.
 - **Everyday chat and alerts:** bookmarks, chat groups, GIFs, colour photos, more emoji, a spam filter, and messages that wait until the radio is back.
