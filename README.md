@@ -149,9 +149,15 @@ Progress so far:
 | Path trace fallback (shows where a route stops) | Done, checked with a real radio |
 | iPhone | Compiles in CI; needs an Apple developer account |
 
-The latest test build is **[0.1.0 test 61](../../releases/tag/v0.1.0-test.61)**, for Android, Mac and Windows. Please update from test 59: this one fixes three older problems, and one of them could send an SOS after a quick tap. Almost nothing new has been tried on a real radio yet, so don't rely on its SOS, check-ins or alarms for your safety. There was no test 60.
+The latest test build is **[0.1.0 test 62](../../releases/tag/v0.1.0-test.62)**, for Android, Mac and Windows. Test 61 was the first one tried with two real radios: messages, check-ins and SOS worked, and the test found three things to fix. They are fixed in test 62:
 
-Test 61 adds:
+- **An SOS goes out first**, and the app asks for your location afterwards. It could start 15 seconds late before.
+- **You can keep typing right after Send.** Letters typed in that moment were lost.
+- **Adding a trip contact** has a search box when the list is long.
+
+That was one test on one phone, so don't rely on its SOS, check-ins or alarms for your safety. If you still have test 59, please update: a quick tap could send an SOS there.
+
+[Test 61](../../releases/tag/v0.1.0-test.61) added:
 
 - **Chats:** swipe to reply, one plus button, and the chat list beside the open chat on wide screens.
 - **Contacts and repeaters:** a full page for each, when every node was last heard, and the repeater's own clock.
